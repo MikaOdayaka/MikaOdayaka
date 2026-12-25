@@ -160,7 +160,8 @@
 <rect x="287" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <line x1="298.0" y1="307.0" x2="298.0" y2="323.0" stroke="#c9d1d9" stroke-width="2"/>
 <polygon points="298.0,307.0 308.0,311.0 298.0,315.0" fill="#f08228"/>
-<rect x="317" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
+<rect x="317" y="301" width="28" height="28" rx="4" fill="#161b22"/>
+<text x="331.0" y="321.0" font-size="17" font-weight="700" text-anchor="middle" fill="#3fb950">2</text>
 <rect x="347" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <text x="16" y="358" font-size="13" fill="#8b949e">playing...</text>
 <text x="376" y="358" font-size="12" text-anchor="end" fill="#6e7681">plays itself every 5 minutes</text>
