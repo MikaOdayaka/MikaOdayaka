@@ -150,8 +150,10 @@
 <rect x="227" y="271" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <line x1="238.0" y1="277.0" x2="238.0" y2="293.0" stroke="#c9d1d9" stroke-width="2"/>
 <polygon points="238.0,277.0 248.0,281.0 238.0,285.0" fill="#f08228"/>
-<rect x="257" y="271" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
-<rect x="287" y="271" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
+<rect x="257" y="271" width="28" height="28" rx="4" fill="#161b22"/>
+<text x="271.0" y="291.0" font-size="17" font-weight="700" text-anchor="middle" fill="#f85149">3</text>
+<rect x="287" y="271" width="28" height="28" rx="4" fill="#161b22"/>
+<text x="301.0" y="291.0" font-size="17" font-weight="700" text-anchor="middle" fill="#f85149">3</text>
 <rect x="317" y="271" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <rect x="347" y="271" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <rect x="17" y="301" width="28" height="28" rx="4" fill="#161b22"/>
@@ -163,7 +165,8 @@
 <rect x="167" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <line x1="178.0" y1="307.0" x2="178.0" y2="323.0" stroke="#c9d1d9" stroke-width="2"/>
 <polygon points="178.0,307.0 188.0,311.0 178.0,315.0" fill="#f08228"/>
-<rect x="197" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
+<rect x="197" y="301" width="28" height="28" rx="4" fill="#161b22"/>
+<text x="211.0" y="321.0" font-size="17" font-weight="700" text-anchor="middle" fill="#f85149">3</text>
 <rect x="227" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <rect x="257" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <rect x="287" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
