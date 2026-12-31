@@ -167,7 +167,8 @@
 <polygon points="178.0,307.0 188.0,311.0 178.0,315.0" fill="#f08228"/>
 <rect x="197" y="301" width="28" height="28" rx="4" fill="#161b22"/>
 <text x="211.0" y="321.0" font-size="17" font-weight="700" text-anchor="middle" fill="#f85149">3</text>
-<rect x="227" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
+<rect x="227" y="301" width="28" height="28" rx="4" fill="#161b22"/>
+<text x="241.0" y="321.0" font-size="17" font-weight="700" text-anchor="middle" fill="#f85149">3</text>
 <rect x="257" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <rect x="287" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
 <rect x="317" y="301" width="28" height="28" rx="4" fill="#30363d" stroke="#484f58"/>
